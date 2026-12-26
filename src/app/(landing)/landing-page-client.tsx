@@ -12,7 +12,6 @@ import { LandingHeader } from "@/components/landing/landing-header";
 import { LandingHero } from "@/components/landing/landing-hero";
 import { MarqueeSection } from "@/components/landing/marquee-section";
 import { PricingSection } from "@/components/landing/pricing-section";
-import { PricingStrip } from "@/components/landing/pricing-strip";
 
 export default function LandingPageClient() {
   return (
